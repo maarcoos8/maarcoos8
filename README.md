@@ -1,6 +1,6 @@
 # Hi, I'm Marcos 👋
 
-**Software engineer from Málaga, Spain.** I studied Software Engineering at the University of Málaga and worked as a backend intern at **NTT DATA**. I mainly build backends with **Java / Spring Boot** and **Python / FastAPI**.
+**Software engineer from Málaga, Spain.** I studied Software Engineering at the University of Málaga and worked as a backend intern at **NTT DATA**. I mainly build backends with **Java / Spring Boot** and **Python / FastAPI**, and lately AI features with **LLMs and RAG**.
 
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-marcos--luque--montiel-0A66C2?style=flat&logo=linkedin&labelColor=0D1117)](https://www.linkedin.com/in/marcos-luque-montiel-9202b93b1)
 [![Email](https://img.shields.io/badge/Email-marluqmon8%40gmail.com-EA4335?style=flat&logo=gmail&logoColor=white&labelColor=0D1117)](mailto:marluqmon8@gmail.com)
@@ -11,6 +11,9 @@
 
 <sub><b>BACKEND</b></sub><br>
 <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@v2.16.0/icons/java/java-original.svg" width="20" height="20" alt="" align="top">&nbsp;Java &nbsp;&nbsp; <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@v2.16.0/icons/spring/spring-original.svg" width="20" height="20" alt="" align="top">&nbsp;Spring Boot &nbsp;&nbsp; JPA &nbsp;&nbsp; <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@v2.16.0/icons/python/python-original.svg" width="20" height="20" alt="" align="top">&nbsp;Python &nbsp;&nbsp; <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@v2.16.0/icons/fastapi/fastapi-original.svg" width="20" height="20" alt="" align="top">&nbsp;FastAPI &nbsp;&nbsp; <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@v2.16.0/icons/sqlalchemy/sqlalchemy-original.svg" width="20" height="20" alt="" align="top">&nbsp;SQLAlchemy &nbsp;&nbsp; <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@v2.16.0/icons/drupal/drupal-original.svg" width="20" height="20" alt="" align="top">&nbsp;Drupal
+
+<sub><b>AI &amp; DATA</b></sub><br>
+<img src="https://cdn.simpleicons.org/googlegemini/8E75B2" width="20" height="20" alt="" align="top">&nbsp;Gemini API &nbsp;&nbsp; Embeddings / RAG &nbsp;&nbsp; <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@v2.16.0/icons/pandas/pandas-original.svg" width="20" height="20" alt="" align="top">&nbsp;pandas &nbsp;&nbsp; <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@v2.16.0/icons/numpy/numpy-original.svg" width="20" height="20" alt="" align="top">&nbsp;NumPy &nbsp;&nbsp; <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@v2.16.0/icons/pytest/pytest-original.svg" width="20" height="20" alt="" align="top">&nbsp;pytest &nbsp;&nbsp; <img src="https://cdn.simpleicons.org/vercel/888888" width="20" height="20" alt="" align="top">&nbsp;Vercel
 
 <sub><b>DATABASES</b></sub><br>
 <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@v2.16.0/icons/postgresql/postgresql-original.svg" width="20" height="20" alt="" align="top">&nbsp;PostgreSQL &nbsp;&nbsp; PostGIS &nbsp;&nbsp; <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@v2.16.0/icons/mysql/mysql-original.svg" width="20" height="20" alt="" align="top">&nbsp;MySQL &nbsp;&nbsp; <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@v2.16.0/icons/mongodb/mongodb-original.svg" width="20" height="20" alt="" align="top">&nbsp;MongoDB
@@ -24,6 +27,10 @@
 ---
 
 ### Featured projects
+
+#### [OrientAI](https://github.com/maarcoos8/orientai) · <sub>Team of 2 · I built the backend and the RAG</sub>
+AI career guidance web app. It recommends real jobs from the European ESCO database (3,005 occupations) using Gemini embeddings and semantic search, then a Gemini call picks the best matches and explains why, with structured and validated output. 111 backend tests, deployed on Vercel.<br>
+`FastAPI` `Gemini` `RAG` `pandas` `NumPy` `pytest` `Vercel`
 
 #### [RestEspe](https://github.com/maarcoos8/RestEspe) · <sub>Final degree project</sub>
 Restaurant finder for people with specific diets, with geolocation, reviews and community validation.<br>
