@@ -28,8 +28,8 @@
 
 ### Featured projects
 
-#### [OrientAI](https://github.com/maarcoos8/orientai) · <sub>Team of 2 · I built the backend and the RAG</sub>
-AI career guidance web app. It recommends real jobs from the European ESCO database (3,005 occupations) using Gemini embeddings and semantic search, then a Gemini call picks the best matches and explains why, with structured and validated output. 111 backend tests, deployed on Vercel.<br>
+#### [OrientAI](https://github.com/maarcoos8/orientai) · <sub>Team of 2 · I built the job-recommendation backend and RAG</sub>
+AI career guidance web app. It recommends real jobs from the European ESCO database (3,005 occupations) using Gemini embeddings and semantic search, then a Gemini call picks the best matches and explains why, with structured and validated output. Tested with pytest, deployed on Vercel.<br>
 `FastAPI` `Gemini` `RAG` `pandas` `NumPy` `pytest` `Vercel`
 
 #### [RestEspe](https://github.com/maarcoos8/RestEspe) · <sub>Final degree project</sub>
