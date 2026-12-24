@@ -31,7 +31,7 @@
 
 ### Featured projects
 
-#### [CRM for Club Holidays Benalmádena](https://maarcoos8.github.io/en/#projects) · <sub>Used daily by the company's team · private code</sub>
+#### [CRM for Club Holidays Benalmádena](https://maarcoos8.github.io/en/#projects) · <sub>Solo developer · Used daily by the company's team · private code</sub>
 Custom CRM to manage clients and bookings. It replaced their Microsoft Access database.<br>
 `Python` `FastAPI` `PostgreSQL`
 
